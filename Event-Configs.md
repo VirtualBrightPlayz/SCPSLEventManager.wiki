@@ -1,5 +1,6 @@
 Example:
-```--name: Event Name Here
+```
+--name: Event Name Here
 --desc: Event Desc here
 --enabled
 my.plugin.id
@@ -7,4 +8,5 @@ my.plugin.id
 not.my.plugin.id.1
 not.my.plugin.id.2
 not.my.plugin.id.3
---end```
+--end
+```
